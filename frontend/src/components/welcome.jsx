@@ -4,6 +4,6 @@ export function Welcome(){
 export function Vit(){
     return <h1>Welcome to visit</h1>;
 }
-export function Wish(){
+export function Wish(){git init
     return <h2>Good morning</h2>
 }
